@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp/
+build/
+dist/
+*.spec
+config.json
+config.json.bak
+*.log
+events.jsonl
